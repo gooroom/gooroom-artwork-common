@@ -1,3 +1,9 @@
+gooroom-artwork-common (5.0.0+grm5~alpha1) UNRELEASED; urgency=medium
+
+  * Rebuild for gooroom-5.0
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Mon, 01 Dec 2025 08:57:01 +0900
+
 gooroom-artwork-common (4.0.0+grm4u1) unstable; urgency=medium
 
   [ cjheo ]
