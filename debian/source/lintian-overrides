@@ -1,0 +1,4 @@
+gooroom-artwork-common source: no-nmu-in-changelog
+gooroom-artwork-common source: source-nmu-has-incorrect-version-number
+gooroom-artwork-common source: latest-debian-changelog-entry-without-new-date
+gooroom-artwork-common source: unknown-field Original-Maintainer
