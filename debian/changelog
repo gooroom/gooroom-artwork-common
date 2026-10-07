@@ -1,3 +1,9 @@
+gooroom-artwork-common (5.1.0+grm5u1) gooroom-5.0; urgency=medium
+
+  * [#1482] Add the Gooroom 5.0 default wallpaper, made for 16:9 screens.
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Thu, 08 Oct 2026 08:52:56 +0900
+
 gooroom-artwork-common (5.0.0+grm5u1) gooroom-5.0; urgency=medium
 
   * local package: Release for gooroom-5.0
